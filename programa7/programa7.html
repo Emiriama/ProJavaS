@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Programa 7 - Validación al enviar</title>
+  <link rel="stylesheet" href="estilo7.css">
+</head>
+<body>
+  <h1>Programa 7: Validación al enviar</h1>
+
+  <form id="regForm" novalidate>
+    <label for="name">Nombre *</label>
+    <input id="name" required>
+
+    <label for="email">Email *</label>
+    <input id="email" type="email" required>
+
+    <label for="password">Password * 
+      <small>(mín. 6 caracteres, una minúscula, una mayúscula y un dígito)</small>
+    </label>
+    <input id="password" type="password" minlength="6" required>
+
+    <label for="comments">Comentarios * (máx 50 caracteres)</label>
+    <textarea id="comments" maxlength="50" required></textarea>
+
+    <label>
+      <input id="accept" type="checkbox"> Acepto las condiciones *
+    </label>
+
+    <button type="submit">Enviar</button>
+    <button type="button" id="resetBtn">Reset</button>
+  </form>
+
+  <p id="submitResult">Sin intento de envío aún.</p>
+
+  <script src="validar7.js"></script>
+</body>
+</html>

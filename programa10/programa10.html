@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Programa 10 - Cálculo de letra DNI</title>
+  <link rel="stylesheet" href="estilo10.css">
+</head>
+<body>
+  <h1>Programa 10: Cálculo de letra del DNI</h1>
+
+  <form id="dniForm">
+    <label for="dniNumero">Número de DNI (sin letra):</label>
+    <input type="number" id="dniNumero" min="0" max="99999999" required>
+
+    <button type="submit">Calcular letra</button>
+    <button type="reset">Limpiar</button>
+  </form>
+
+  <p id="resultado">Resultado: --</p>
+
+  <script src="validar10.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Calificación final - Algoritmos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" type="text/css" media="screen" href="estilo4.css" />
+  <script src="validar4.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <h1>Calificación Algoritmos</h1>
+    <form id="formNotas">
+      <label for="p1">Parcial 1</label>
+      <input id="p1" type="number" min="0" max="10" step="0.1" required>
+      <label for="p2">Parcial 2</label>
+      <input id="p2" type="number" min="0" max="10" step="0.1" required>
+      <label for="p3">Parcial 3</label>
+      <input id="p3" type="number" min="0" max="10" step="0.1" required>
+      <label for="final">Examen final</label>
+      <input id="final" type="number" min="0" max="10" step="0.1" required>
+      <label for="trabajo">Trabajo final</label>
+      <input id="trabajo" type="number" min="0" max="10" step="0.1" required>
+      <button type="submit">Calcular</button>
+    </form>
+    <h2 id="res"></h2>
+  </main>
+</body>
+</html>
